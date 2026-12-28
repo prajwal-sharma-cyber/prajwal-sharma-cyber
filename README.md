@@ -22,6 +22,12 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=prajwal-sharma-cyber&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+
+
+## 🐍 Contribution snake
+
+<p align="center"><img src="assets/snake.svg" alt="Contribution snake animation" /></p>
+
 </div>
 
 > **How to access:** Start with the 3 pinned projects below, open any repo README for clone/run steps, or try the fun interactive games and AI demos linked in this profile. All projects are defensive, tested, and use synthetic data only.
