@@ -126,10 +126,30 @@ Every serious project README also has a **How to access this project** section w
 *All projects are defensive, educational, and use synthetic data only.*
 
 
+## 🚀 Live demos — click and try, no install
+
+GitHub Pages is not enabled yet, so these use raw.githack mirrors of the same `index.html` files in each repo. Verified loading 28 Dec 2026.
+
+**🎮 Play the games**
+- [▶️ Phishing Spotter Game](https://raw.githack.com/prajwal-sharma-cyber/phishing-spotter-game/main/index.html) — phishing or legit?
+- [▶️ Password Strength Arcade](https://raw.githack.com/prajwal-sharma-cyber/password-strength-arcade/main/index.html) — beat the cracker (practice passwords only)
+- [▶️ SOC Triage Simulator](https://raw.githack.com/prajwal-sharma-cyber/soc-triage-simulator/main/index.html) — pick the best analyst action
+
+**🧪 API Lab**
+- [▶️ Use API Lab New live](https://raw.githack.com/prajwal-sharma-cyber/api-lab-new/main/index.html) — send GET/POST requests, check security headers
+- [🎬 Watch API Lab demo](https://raw.githack.com/prajwal-sharma-cyber/api-lab-new/main/demo/index.html) — 42s real request
+
+**🤖 AI project demos (32s each, real outputs)**
+- [🎬 PrajiGPT demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/prajigpt/demo/index.html)
+- [🎬 RAG From Scratch demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/rag-from-scratch/demo/index.html)
+- [🎬 AI Agent demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/ai-agent-github/demo/index.html)
+- [🎬 MCP Server demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/mcp-server-tools/demo/index.html)
+- [🎬 RAG Evals demo](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/rag-evals/demo/index.html)
+
 ## 🤖 AI Projects (Dec 2026)
-1. [PrajiGPT](prajigpt/) — tiny GPT from scratch in NumPy (causal attention, hand-written backprop, Adam)
-2. [RAG From Scratch](rag-from-scratch/) — chunking, TF-IDF embeddings, cosine retrieval, cited answers
-3. [AI Agent](ai-agent-github/) — GitHub issue triage agent (classify, search codebase, fix plan)
+1. [PrajiGPT](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/prajigpt) — tiny GPT from scratch in NumPy (causal attention, hand-written backprop, Adam)
+2. [RAG From Scratch](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/rag-from-scratch) — chunking, TF-IDF embeddings, cosine retrieval, cited answers
+3. [AI Agent](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/ai-agent-github) — GitHub issue triage agent (classify, search codebase, fix plan)
    - 🎬 **[Watch the demo video](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/ai-agent-github/demo/index.html)** — intelligent questions, real answers (32s)
-4. [MCP Server](mcp-server-tools/) — Model Context Protocol server, 4 security tools
-5. [RAG Evals](rag-evals/) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
+4. [MCP Server](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/mcp-server-tools) — Model Context Protocol server, 4 security tools
+5. [RAG Evals](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/rag-evals) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
