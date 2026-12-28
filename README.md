@@ -11,6 +11,12 @@
 
 [![Portfolio Website](https://img.shields.io/badge/Portfolio-View_Live_Site-00B8A9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/portfolio-site/index.html)
 
+### 🖥️ [Try Prajwal XP — my separate interactive desktop portfolio](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/portfolio-xp/index.html)
+
+**A second, standalone portfolio: click the desktop icons, open windows and explore projects, games and certificates.**
+
+[![Prajwal XP Portfolio](https://img.shields.io/badge/Prajwal_XP-Open_Desktop_Portfolio-245EDB?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/portfolio-xp/index.html)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prajwal-sharma-503435175)
 [![Email](https://img.shields.io/badge/Email-sharmaprajwal67%40icloud.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharmaprajwal67@icloud.com)
 [![GitHub](https://img.shields.io/badge/GitHub-prajwal--sharma--cyber-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajwal-sharma-cyber)
