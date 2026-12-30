@@ -169,3 +169,12 @@ GitHub Pages is not enabled yet, so these use raw.githack mirrors of the same `i
    - 🎬 **[Watch the demo video](https://raw.githack.com/prajwal-sharma-cyber/Praji69/main/ai-agent-github/demo/index.html)** — intelligent questions, real answers (32s)
 4. [MCP Server](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/mcp-server-tools) — Model Context Protocol server, 4 security tools
 5. [RAG Evals](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/rag-evals) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
+
+## Latest build — 30 Dec 2026
+Six genuine improvements, each with tests and docs: shift-handover queue
+metrics in [soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant),
+LDE-014 recovery-inhibition rule (T1490) in [log-detection-engine](https://github.com/prajwal-sharma-cyber/log-detection-engine),
+offline URL risk scoring in [phishing-email-analyzer](https://github.com/prajwal-sharma-cyber/phishing-email-analyzer),
+dormant-account reactivation in [mfa-fatigue-detector](https://github.com/prajwal-sharma-cyber/mfa-fatigue-detector),
+session-token reuse check (T1550.001) in [impossible-travel-detector](https://github.com/prajwal-sharma-cyber/impossible-travel-detector),
+and 2 new alerts in [soc-triage-simulator](https://github.com/prajwal-sharma-cyber/soc-triage-simulator) (8 total, max score 78).
