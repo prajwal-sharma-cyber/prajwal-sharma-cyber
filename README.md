@@ -170,11 +170,17 @@ GitHub Pages is not enabled yet, so these use raw.githack mirrors of the same `i
 4. [MCP Server](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/mcp-server-tools) — Model Context Protocol server, 4 security tools
 5. [RAG Evals](https://github.com/prajwal-sharma-cyber/Praji69/tree/main/rag-evals) — 50-question benchmark: 86% hit@1, 98% hit@3, 98% keyword accuracy
 
-## Latest build — 31 Dec 2026
-Six genuine improvements, each with tests and docs: port-scan fan-out
-detector (T1046) in [network-traffic-analyzer](https://github.com/prajwal-sharma-cyber/network-traffic-analyzer),
-IOC refang + validator in [python-security-toolkit](https://github.com/prajwal-sharma-cyber/python-security-toolkit),
-scheduled-task persistence detector (T1053.005) in [01-cybersecurity-soc-home-lab](https://github.com/prajwal-sharma-cyber/01-cybersecurity-soc-home-lab),
-offline Permissions-Policy checker in [web-security-headers-scanner](https://github.com/prajwal-sharma-cyber/web-security-headers-scanner),
-4 new rounds in [phishing-spotter-game](https://github.com/prajwal-sharma-cyber/phishing-spotter-game) (16 total, max score 160),
-and a diceware-style passphrase estimator in [password-strength-arcade](https://github.com/prajwal-sharma-cyber/password-strength-arcade).
+## Latest build — 1 Jan 2027
+Six genuine improvements, each with tests and docs: syslog input adapter in
+[soc-alert-triage-assistant](https://github.com/prajwal-sharma-cyber/soc-alert-triage-assistant),
+LDE-015 credential-access rule (T1003) in
+[log-detection-engine](https://github.com/prajwal-sharma-cyber/log-detection-engine),
+offline attachment-risk scoring (T1566.001) in
+[phishing-email-analyzer](https://github.com/prajwal-sharma-cyber/phishing-email-analyzer),
+MFA method-downgrade check (T1556.006) in
+[mfa-fatigue-detector](https://github.com/prajwal-sharma-cyber/mfa-fatigue-detector),
+country-velocity check (T1078) in
+[impossible-travel-detector](https://github.com/prajwal-sharma-cyber/impossible-travel-detector),
+and 2 new scenarios in
+[soc-triage-simulator](https://github.com/prajwal-sharma-cyber/soc-triage-simulator)
+(10 alerts, max score 98).
